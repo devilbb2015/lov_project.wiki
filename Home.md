@@ -4,6 +4,7 @@
 - [전체 유저 조회](https://github.com/devilbb2015/lov_project/wiki/전체유저조회)
 - [회원가입](https://github.com/devilbb2015/lov_project/wiki/회원가입)
 - [로그인](https://github.com/devilbb2015/lov_project/wiki/로그인)
+- [유저정보](https://github.com/devilbb2015/lov_project/wiki/유저정보)
 
 ### 게시물 관리
 - [게시물 전체 조회](https://github.com/devilbb2015/lov_project/wiki/게시물전체조회)
