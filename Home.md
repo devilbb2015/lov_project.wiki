@@ -12,4 +12,5 @@
 - [게시물 상세조회](https://github.com/devilbb2015/lov_project/wiki/게시물상세조회)
 - [게시물 수정](https://github.com/devilbb2015/lov_project/wiki/게시물수정)
 - [게시물 삭제](https://github.com/devilbb2015/lov_project/wiki/게시물삭제)
+- [댓글 작성]
 
